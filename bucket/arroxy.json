@@ -1,10 +1,10 @@
 {
-  "version": "1.3.3",
+  "version": "1.4.0",
   "description": "Free, open-source video downloader for YouTube and 2000+ other sites, with a built-in browser for sites that need a sign-in.",
   "homepage": "https://arroxy.com",
   "license": "AGPL-3.0-or-later",
-  "url": "https://github.com/Arroxy/Arroxy/releases/download/v1.3.3/Arroxy-win-x64-Portable.exe",
-  "hash": "sha256:4f8564c40ffaebe6603c17e6cc5ef741ffade50c1df3a098de3ff10e457bf212",
+  "url": "https://github.com/Arroxy/Arroxy/releases/download/v1.4.0/Arroxy-win-x64-Portable.exe",
+  "hash": "sha256:02a3a4c4473033a6b4255451e76ac8c15551bc2e2a14d412f5132cdfc678fcb6",
   "bin": "Arroxy-win-x64-Portable.exe",
   "shortcuts": [
     [
